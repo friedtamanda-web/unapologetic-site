@@ -65,7 +65,7 @@
   article figcaption{font-family:var(--mono);font-size:.76rem;color:var(--gray);margin-top:10px}
   .band{margin:38px 0;padding:44px 28px;background:var(--tul-band,#1E1721);text-align:center;border-radius:4px}
   .band p{font-family:var(--display);font-weight:600;font-size:clamp(1.4rem,3.2vw,2rem);line-height:1.18;color:var(--tul-band-fg,#F3ECEB)!important;margin:0 auto!important;max-width:24ch}
-  .band p::first-letter{all:unset}
+  article .band p::first-letter,article .cta-end p::first-letter,article .sources p::first-letter{float:none;font:inherit;color:inherit;margin:0;line-height:inherit}
   .band p em{color:var(--tul-band-accent,#DB7C95)!important;font-style:italic}
   .cta-end{border-top:1px solid var(--line);margin-top:40px;padding-top:30px}
   .cta-end .btn{margin:6px 8px 6px 0;color:#fff;text-decoration:none}
